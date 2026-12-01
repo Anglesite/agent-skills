@@ -2,8 +2,8 @@
 name: domain
 description: "Manage DNS records: email, Bluesky, verification. Use when the owner needs to add or change DNS records — custom email, Bluesky handle verification, Google or other site verification, or other domain settings."
 license: ISC
-compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22). Deploy/provisioning steps require a Cloudflare account and Wrangler."
-allowed-tools: "Bash(npm run ai-cf *) Write Read mcp__cloudflare__search_cloudflare_documentation"
+compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
+allowed-tools: "Bash(npm run ai-cf *) Write Read"
 metadata:
   author: "David W. Keith"
   version: "1.12.0"
@@ -23,7 +23,7 @@ Read `EXPLAIN_STEPS` from `.site-config`. If `true` or not set, tell the owner w
 
 ## Look up current Cloudflare docs first
 
-Before explaining DNS records, verification flows, propagation behavior, or any Cloudflare-specific quirk to the owner, call `mcp__cloudflare__search_cloudflare_documentation` with a query that names what's being set up (e.g., "DMARC record syntax Cloudflare DNS", "Bluesky _atproto TXT verification", "domain verification CAA record", "MX records Cloudflare Email Routing"). Read the matching result before answering — Cloudflare ships changes to defaults and dashboard flows often, and stale advice misroutes the owner. If the search returns nothing useful, say so rather than guessing from training data.
+Before explaining DNS records, verification flows, propagation behavior, or any Cloudflare-specific quirk to the owner, call a Cloudflare `search_cloudflare_documentation` tool if one is available (tools are found by suffix — see `references/docs/cloudflare-mcp.md`) with a query that names what's being set up (e.g., "DMARC record syntax Cloudflare DNS", "Bluesky _atproto TXT verification", "domain verification CAA record", "MX records Cloudflare Email Routing"). Read the matching result before answering — Cloudflare ships changes to defaults and dashboard flows often, and stale advice misroutes the owner. If the tool is not available or the search returns nothing useful, say so rather than guessing from training data.
 
 Skip this when the request is mechanical (e.g., the owner pasted the exact records a third party told them to add).
 

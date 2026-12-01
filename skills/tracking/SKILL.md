@@ -1,9 +1,9 @@
 ---
 name: tracking
-description: "Embed Meta Pixel, Google Ads / GA4, LinkedIn, TikTok, Pinterest, or X conversion pixels via @astrojs/partytown (off the main thread), plus Microsoft Clarity analytics (heatmaps + session recording) on the main thread. All gated behind cookie consent. Use when the owner runs ads and needs a Meta, Google, LinkedIn, TikTok, Pinterest, or X conversion pixel, or wants Microsoft Clarity heatmaps."
+description: "Install ad conversion pixels (Meta, Google Ads / GA4, LinkedIn, TikTok, Pinterest, X) and Microsoft Clarity, gated behind cookie consent. Use when the owner runs ads and needs a Meta, Google, LinkedIn, TikTok, Pinterest, or X conversion pixel, or wants Microsoft Clarity heatmaps."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
-allowed-tools: "Bash(npm install *) Bash(npm run build) Bash(npx astro check) Bash(grep *) Write Read Edit Glob"
+allowed-tools: "Bash(npm install *) Bash(npm run build) Bash(npx astro check) Bash(grep *) Write Read Edit Glob Bash(npm run ai-csp *)"
 metadata:
   author: "David W. Keith"
   version: "1.12.0"
@@ -233,6 +233,14 @@ Open `src/pages/privacy.astro`. For each platform installed, add one line under 
 Bump `CONSENT_VERSION` in `.site-config` by one if consent is enabled — the consent runtime treats the existing cookie as expired and re-prompts visitors so they can review the new vendors.
 
 ## Step 7 — Verify
+
+First allow the loader domains in the CSP. The shipped `public/_headers` permits none of them, and nothing adds them at build time. With the `TRACKING_*` keys saved in `.site-config`:
+
+```sh
+npm run ai-csp
+```
+
+It adds only the domains for the configured platforms, in place, and prints each one. If a platform is later removed, delete its `TRACKING_*` key and run `npm run ai-csp -- --prune`.
 
 ```sh
 npx astro check

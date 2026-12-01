@@ -3,7 +3,7 @@ name: qr
 description: "Generate QR codes with UTM tracking, shortlink redirects, and campaign-tagged URLs. Use when the owner needs a QR code for print, signage, packaging, or an event, especially one that tracks where scans come from."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
-allowed-tools: "Bash(npm run ai-qr) Write Read Glob"
+allowed-tools: "Bash(npm run ai-qr *) Write Read Edit Glob"
 metadata:
   author: "David W. Keith"
   version: "1.12.0"
@@ -52,17 +52,21 @@ When the owner asks for a QR code, determine what they need:
 
 For each QR code, ask for a label (e.g., "table-tent", "business-card", "spring-flyer"). This becomes the `utm_campaign` value for tracking.
 
-Generate with:
+Generate one code per command. `--label` becomes both the `utm_campaign` value and the file name; `--path` is the page the code opens (omit it for the homepage):
 
 ```sh
-npm run ai-qr
+npm run ai-qr -- --label business-card
 ```
 
-For custom pages, the skill should read `.site-config` for `SITE_DOMAIN` and generate URLs with `buildQrUrl()`.
+```sh
+npm run ai-qr -- --path /menu --label table-tent
+```
+
+With no arguments it writes `homepage.svg` for the homepage. The script reads `SITE_DOMAIN` from `.site-config` (it stops with a message if the site has no domain yet), cleans the label (lowercase, dashes), and prints the file name and the full tracked URL — read both back from its output rather than guessing them. For a sheet of several codes, run it once per code.
 
 QR codes are saved as SVGs to `public/images/qr/`, branded with the site's primary color.
 
-Tell the owner: "Your QR code is saved at `public/images/qr/[name].svg`. It's an SVG so it prints perfectly at any size — business card to poster."
+Tell the owner: "Your QR code is saved at `public/images/qr/[label].svg`. It's an SVG so it prints perfectly at any size — business card to poster."
 
 ## Step 2 — Shortlink redirects
 
@@ -99,7 +103,7 @@ If the values have issues (e.g., medium="facebook"), explain: "I adjusted 'faceb
 
 Tell the owner: "You can see how each QR code, shortlink, and ad campaign is performing by running `/anglesite:stats`. It shows a breakdown of visits from each campaign."
 
-The stats skill queries UTM parameters from Cloudflare Analytics and displays them using `formatCampaigns()`.
+The stats skill reads the campaign breakdown from Cloudflare Analytics.
 
 ## Keep docs in sync
 

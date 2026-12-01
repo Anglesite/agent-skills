@@ -1,0 +1,44 @@
+---
+interface Props {
+  /** The shop's myshopify.com domain (e.g., "my-store.myshopify.com") */
+  domain: string;
+  /** Storefront API access token (public, safe for client-side) */
+  storefrontAccessToken: string;
+  /** Shopify product ID from the embed snippet */
+  productId: string;
+  /** Button label */
+  buttonLabel?: string;
+}
+
+const {
+  domain,
+  storefrontAccessToken,
+  productId,
+  buttonLabel = "Buy Now",
+} = Astro.props;
+
+const componentId = `shopify-product-${productId}`;
+---
+
+<div
+  id={componentId}
+  class="shopify-buy-button"
+  data-shopify-domain={domain}
+  data-shopify-token={storefrontAccessToken}
+  data-shopify-product={productId}
+  data-shopify-label={buttonLabel}
+>
+</div>
+
+{/* Props travel as data-* attributes: the site CSP blocks inline scripts
+    (ADR-0008), so this is bundled and served first-party from /_astro/. */}
+<script>
+  import { initShopifyBuyButtons } from "../scripts/shopify-buy-button";
+  initShopifyBuyButtons();
+</script>
+
+<style>
+  .shopify-buy-button {
+    min-height: 3rem;
+  }
+</style>

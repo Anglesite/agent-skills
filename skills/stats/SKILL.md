@@ -1,6 +1,6 @@
 ---
 name: stats
-description: "Show site analytics in plain language. Use when the owner asks how many visitors they get, which pages are popular, where traffic comes from, or how the site is doing."
+description: "Report site traffic, top pages, referrers, and form or signup conversions from Cloudflare analytics in plain language. Use when the owner asks how many visitors they get, which pages are popular, where traffic comes from, or how the site is doing."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
 allowed-tools: "Bash(npm run ai-cf *) Bash(grep *) Bash(git log *) Bash(cat perf-trend.json) Write Edit Read Glob"
