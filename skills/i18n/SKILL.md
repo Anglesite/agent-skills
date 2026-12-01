@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "Bash(npm run build) Bash(npx astro check) Write Read Glob Edit"
 metadata:
   author: "David W. Keith"
-  version: "1.12.0"
+  version: "1.13.0"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "model-only"
 ---
