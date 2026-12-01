@@ -3,7 +3,7 @@ name: booking
 description: "Embed appointment scheduling (Cal.com or Calendly) into the site. Use when the owner wants customers to book appointments, classes, or consultations online, or mentions Cal.com or Calendly."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
-allowed-tools: "Write Read Glob Bash(npm run build) Bash(npx astro check)"
+allowed-tools: "Write Read Glob Bash(npm run build) Bash(npx astro check) Edit"
 metadata:
   author: "David W. Keith"
   version: "1.10.1"

@@ -3,7 +3,7 @@ name: i18n
 description: "Set up multi-language support with localized routes, hreflang, and language switcher. Use when the site needs content in more than one language, translated pages, or a language switcher."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
-allowed-tools: "Bash(npm run build) Bash(npx astro check) Write Read Glob"
+allowed-tools: "Bash(npm run build) Bash(npx astro check) Write Read Glob Edit"
 metadata:
   author: "David W. Keith"
   version: "1.10.1"

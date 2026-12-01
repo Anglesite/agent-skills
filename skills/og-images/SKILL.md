@@ -2,8 +2,8 @@
 name: og-images
 description: "Generate branded OG images for social sharing: per-page and site-wide, using Satori. Use when the owner wants nicer link previews when pages are shared on social media or in messaging apps."
 license: ISC
-compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22). Deploy/provisioning steps require a Cloudflare account and Wrangler."
-allowed-tools: "Bash(npm run ai-images) Bash(npm run ai-og) Bash(npx wrangler r2 *) mcp__cloudflare__r2_bucket_create mcp__cloudflare__r2_bucket_get mcp__cloudflare__r2_buckets_list Read Glob Write"
+compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
+allowed-tools: "Bash(npm run ai-images) Bash(npm run ai-og) Read Glob Write"
 metadata:
   author: "David W. Keith"
   version: "1.10.1"

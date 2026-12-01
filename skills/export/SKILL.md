@@ -2,8 +2,8 @@
 name: export
 description: "Produce a portable export of the site (built HTML, content, media, MIGRATING.md) so the owner can self-host or move to any other platform. Use when the owner wants to leave Anglesite, self-host elsewhere, move to another platform, or keep a portable copy of the whole site."
 license: ISC
-compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22). Deploy/provisioning steps require a Cloudflare account and Wrangler."
-allowed-tools: "Bash(npm run build) Bash(mkdir *) Bash(cp *) Bash(rsync *) Bash(zip *) Bash(ls *) Bash(find *) Bash(du *) Bash(grep *) Bash(date *) Bash(git rev-parse *) Bash(npx wrangler r2 *) mcp__cloudflare__r2_bucket_create mcp__cloudflare__r2_bucket_get mcp__cloudflare__r2_buckets_list Read Write"
+compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
+allowed-tools: "Bash(npm run build) Bash(mkdir *) Bash(cp *) Bash(rsync *) Bash(zip *) Bash(ls *) Bash(find *) Bash(du *) Bash(grep *) Bash(date *) Bash(git rev-parse *) Read Write Edit"
 metadata:
   author: "David W. Keith"
   version: "1.10.1"

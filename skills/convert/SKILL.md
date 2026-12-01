@@ -3,7 +3,7 @@ name: convert
 description: "Convert an existing static site generator project (Hugo, Jekyll, Next.js, Gatsby, Nuxt, Docusaurus, VuePress, MkDocs, Eleventy, Hexo) to Anglesite/Astro. Use when the owner has the source folder of an existing static-site-generator project and wants it moved to Anglesite."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22)."
-allowed-tools: "Bash(npm run build) Bash(npm install) Bash(npm run ai-alt) Bash(zsh *) Bash(node *) Bash(npx sharp-cli *) Bash(mkdir *) Bash(git add *) Bash(git commit *) Bash(ls *) Bash(wc *) Bash(cp *) Bash(find src/content/posts *) Bash(find public/images *) Bash(find */images *) Bash(find */public *) Bash(find */static *) Bash(find */source *) Bash(find */content *) Bash(find */docs *) Bash(find */_posts *) Bash(find */layouts *) Bash(find */templates *) Bash(find */_includes *) Write Read Glob Edit"
+allowed-tools: "Bash(npm run build) Bash(npm install) Bash(npm run ai-alt) Bash(zsh *) Bash(node *) Bash(npx sharp-cli *) Bash(mkdir *) Bash(git add *) Bash(git commit *) Bash(ls *) Bash(wc *) Bash(cp *) Bash(find src/content/posts *) Bash(find public/images *) Bash(find */images *) Bash(find */public *) Bash(find */static *) Bash(find */source *) Bash(find */content *) Bash(find */docs *) Bash(find */_posts *) Bash(find */layouts *) Bash(find */templates *) Bash(find */_includes *) Write Read Glob Edit Bash(find src/pages *)"
 metadata:
   author: "David W. Keith"
   version: "1.10.1"
