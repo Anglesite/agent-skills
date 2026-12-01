@@ -12,7 +12,7 @@ material lives in its `references/` directory.
 > [`Anglesite/anglesite-skills`](https://github.com/Anglesite/anglesite-skills) on every
 > merge to `main`. File issues and changes there.
 
-**Version:** 1.10.1 · **License:** ISC · 56 skills
+**Version:** 1.11.0 · **License:** ISC · 56 skills
 
 ## Install
 
