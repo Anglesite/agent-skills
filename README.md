@@ -2,6 +2,8 @@
 
 # Anglesite — Open Agent Skills
 
+[![skills.sh](https://skills.sh/b/anglesite/agent-skills)](https://skills.sh/anglesite/agent-skills)
+
 [Anglesite](https://github.com/Anglesite/anglesite-skills) is an AI webmaster that builds,
 designs, and deploys small-business websites (Astro + Keystatic on Cloudflare Workers).
 These are its skills in the [Agent Skills](https://agentskills.io) format, for any agent the
