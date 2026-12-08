@@ -14,7 +14,7 @@ material lives in its `references/` directory.
 > [`Anglesite/anglesite-skills`](https://github.com/Anglesite/anglesite-skills) on every
 > merge to `main`. File issues and changes there.
 
-**Version:** 1.15.1 · **License:** ISC · 56 skills
+**Version:** 1.15.2 · **License:** ISC · 56 skills
 
 ## Install
 

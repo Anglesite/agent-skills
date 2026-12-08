@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "WebFetch Bash(curl *) Bash(npx sharp-cli *) Bash(mkdir *) Bash(npm run build) Bash(npm install) Bash(npm run ai-alt) Bash(npm ls playwright) Bash(npm install playwright) Bash(npx playwright install *) Bash(bash *) Bash(node *) Bash(git rev-parse *) Bash(git checkout draft) Bash(git checkout -b draft) Bash(git add *) Bash(git commit *) Bash(git push *) Bash(wc *) Bash(grep *) Bash(cp *) Bash(find src/content/posts *) Bash(find src/pages *) Bash(find public/images *) Write Read Glob Edit"
 metadata:
   author: "David W. Keith"
-  version: "1.15.1"
+  version: "1.15.2"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "user-facing"
   argument-hint: "[website URL]"
