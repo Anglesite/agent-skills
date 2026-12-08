@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "Bash(npm run ai-cf *) Bash(grep *) Bash(git log *) Bash(cat perf-trend.json) Write Edit Read Glob"
 metadata:
   author: "David W. Keith"
-  version: "1.13.0"
+  version: "1.14.0"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "user-facing"
 ---
