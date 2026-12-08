@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "Bash(bash *) Bash(npm run *) Bash(npm install *) Bash(npm outdated *) Bash(npm audit *) Bash(npx astro check) Bash(git status *) Bash(git rev-parse *) Bash(git checkout draft) Bash(git checkout -b draft) Bash(git add *) Bash(git commit *) Bash(git restore *) Write Read Glob Edit"
 metadata:
   author: "David W. Keith"
-  version: "1.15.0"
+  version: "1.15.1"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "user-facing"
 ---
