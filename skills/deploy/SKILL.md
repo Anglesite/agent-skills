@@ -3,7 +3,7 @@ name: deploy
 description: "Build, security scan, and deploy to Cloudflare Workers. Use when the owner asks to publish, launch, go live, deploy, or push changes to their live website."
 license: ISC
 compatibility: "Designed for Claude Code / compatible agents operating inside an Anglesite project (Astro + Keystatic, Node >=22). Deploy/provisioning steps require a Cloudflare account and Wrangler."
-allowed-tools: "Bash(npm run build) Bash(npm run deploy *) Bash(npm run preview *) Bash(npm run ai-linkcheck *) Bash(npm run ai-a11y *) Bash(npm run ai-a14y *) Bash(npm run ai-perf *) Bash(npm run ai-webmention-send *) Bash(npx wrangler *) Bash(grep *) Bash(find dist/ *) Bash(gh *) Bash(git add *) Bash(git commit *) Bash(git push *) Bash(git checkout *) Bash(git merge *) Bash(git branch *) Bash(kill *) Write Read Bash(npm run predeploy *) Bash(npm run ai-seo *) Bash(npm install --save-dev a14y) Bash(npm run ai-csp *)"
+allowed-tools: "Bash(npm run build) Bash(npm run deploy *) Bash(npm run preview *) Bash(npm run ai-linkcheck *) Bash(npm run ai-a11y *) Bash(npm run ai-a14y *) Bash(npm run ai-perf *) Bash(npm run ai-webmention-send *) Bash(npm run ai-webmentions -- list *) Bash(npx wrangler *) Bash(grep *) Bash(find dist/ *) Bash(gh *) Bash(git add *) Bash(git commit *) Bash(git push *) Bash(git checkout *) Bash(git merge *) Bash(git branch *) Bash(kill *) Write Read Bash(npm run predeploy *) Bash(npm run ai-seo *) Bash(npm install --save-dev a14y) Bash(npm run ai-csp *)"
 metadata:
   author: "David W. Keith"
   version: "1.17.0"
