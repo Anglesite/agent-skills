@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "WebFetch Write Read Edit Glob Bash(npm run build)"
 metadata:
   author: "David W. Keith"
-  version: "1.16.2"
+  version: "1.17.0"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "model-only"
 ---
