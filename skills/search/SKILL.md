@@ -6,7 +6,7 @@ compatibility: "Designed for Claude Code / compatible agents operating inside an
 allowed-tools: "Bash(npm install astro-pagefind) Bash(npm run build) Write Read Edit Glob Bash(npm run ai-csp *)"
 metadata:
   author: "David W. Keith"
-  version: "1.20.0"
+  version: "1.21.0"
   source: "https://github.com/Anglesite/anglesite-skills"
   invocation: "user-facing"
 ---
