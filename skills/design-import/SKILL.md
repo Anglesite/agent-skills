@@ -12,6 +12,10 @@ metadata:
   argument-hint: "[Canva site URL or freedesignmd.com system URL]"
 ---
 
+> **Paths in this skill.** Run every command from the site's folder. In commands, replace `SKILL_DIR`
+> with the absolute path of the folder that holds this `SKILL.md`. Paths that start with `references/`
+> are in that same folder. This also applies to the commands in the files under `references/`.
+
 Import design tokens (colors, fonts, spacing) and page layouts from a Canva
 published site or [freedesignmd.com](https://freedesignmd.com)
 design system to build an Astro site that matches. Extracts the visual identity
@@ -107,7 +111,7 @@ Tell the owner:
 > "I need to set up the basic project files first. This only takes a moment."
 
 ```sh
-bash "references/scripts/scaffold.sh" --yes .
+bash "SKILL_DIR/references/scripts/scaffold.sh" --yes .
 ```
 
 Ask only: "What should we call the site?" — that's `SITE_NAME`. **Don't ask for the owner's name here**; the design-import flow doesn't need it. It will be collected on-demand by skills that do (see "On-demand owner name" in the `start` skill).
@@ -174,13 +178,13 @@ mkdir -p .anglesite/tmp
 If RENDER_BACKEND is `safari` (a visible Safari window will open):
 
 ```sh
-node references/scripts/design-import/canva-safari.mjs --site "SOURCE_URL" > .anglesite/tmp/canva-extraction.json
+node "SKILL_DIR/references/scripts/design-import/canva-safari.mjs" --site "SOURCE_URL" > .anglesite/tmp/canva-extraction.json
 ```
 
 If RENDER_BACKEND is `playwright`:
 
 ```sh
-node references/scripts/design-import/canva-playwright.mjs --site "SOURCE_URL" > .anglesite/tmp/canva-extraction.json
+node "SKILL_DIR/references/scripts/design-import/canva-playwright.mjs" --site "SOURCE_URL" > .anglesite/tmp/canva-extraction.json
 ```
 
 If the Safari extraction fails (non-zero exit), fall back to the Playwright
@@ -262,7 +266,7 @@ Tell the owner:
 Run the design axis inference script:
 
 ```sh
-node references/scripts/design-import/infer-axes.mjs .anglesite/tmp/canva-extraction.json
+node "SKILL_DIR/references/scripts/design-import/infer-axes.mjs" .anglesite/tmp/canva-extraction.json
 ```
 
 This reads the extracted colors, fonts, and layout patterns to determine where
@@ -287,7 +291,7 @@ For each page in EXTRACTION_RESULT, classify the sections using the layout
 heuristics script:
 
 ```sh
-node references/scripts/design-import/layout-heuristics.mjs .anglesite/tmp/canva-extraction.json
+node "SKILL_DIR/references/scripts/design-import/layout-heuristics.mjs" .anglesite/tmp/canva-extraction.json
 ```
 
 This maps each extracted section to a semantic type: `hero`, `feature-grid`,
@@ -321,7 +325,7 @@ Run the text hierarchy script to determine heading levels and body text from
 the extracted text elements:
 
 ```sh
-node references/scripts/design-import/text-hierarchy.mjs .anglesite/tmp/canva-extraction.json
+node "SKILL_DIR/references/scripts/design-import/text-hierarchy.mjs" .anglesite/tmp/canva-extraction.json
 ```
 
 This uses font size, weight, and position to assign `h1`, `h2`, `h3`, `p`, and
@@ -401,7 +405,7 @@ Wait a few seconds for it to start, then run the comparison script, passing the
 page paths you imported (defaults to `/` if omitted):
 
 ```sh
-node references/scripts/design-import/comparison.mjs "SOURCE_URL" "http://localhost:4321" / /services /about
+node "SKILL_DIR/references/scripts/design-import/comparison.mjs" "SOURCE_URL" "http://localhost:4321" / /services /about
 ```
 
 Save screenshots to `docs/design-import/comparison/`. Stop the dev server.

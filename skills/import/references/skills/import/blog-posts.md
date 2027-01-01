@@ -130,7 +130,7 @@ Use the RENDER_BACKEND resolved in Step 1a.2:
   first in the batch — design tokens are extracted from the first URL only:
 
   ```sh
-  node references/scripts/import/browser/safari-driver.mjs "HOMEPAGE_URL" "POST_URL_1" "POST_URL_2" …
+  node "SKILL_DIR/references/scripts/import/browser/safari-driver.mjs" "HOMEPAGE_URL" "POST_URL_1" "POST_URL_2" …
   ```
 
   Reads back as NDJSON, one line per post.
@@ -138,7 +138,7 @@ Use the RENDER_BACKEND resolved in Step 1a.2:
 - **playwright** — one invocation per post:
 
   ```sh
-  node references/scripts/import/wix/wix-playwright.mjs "POST_URL"
+  node "SKILL_DIR/references/scripts/import/wix/wix-playwright.mjs" "POST_URL"
   ```
 
 Each result is `{tokens, content}` where `content` has `{body, images, title, navLinks}`.
@@ -154,8 +154,8 @@ only:
 
 ```sh
 curl -sL --create-dirs -o .anglesite/tmp/wix-post.html "POST_URL"
-node references/scripts/import/wix/wix-extract.mjs post .anglesite/tmp/wix-post.html
-node references/scripts/import/wix/wix-extract.mjs meta .anglesite/tmp/wix-post.html
+node "SKILL_DIR/references/scripts/import/wix/wix-extract.mjs" post .anglesite/tmp/wix-post.html
+node "SKILL_DIR/references/scripts/import/wix/wix-extract.mjs" meta .anglesite/tmp/wix-post.html
 ```
 
 If extraction returns empty content from either method, add the post to

@@ -11,6 +11,10 @@ metadata:
   invocation: "user-facing"
 ---
 
+> **Paths in this skill.** Run every command from the site's folder. In commands, replace `SKILL_DIR`
+> with the absolute path of the folder that holds this `SKILL.md`. Paths that start with `references/`
+> are in that same folder. This also applies to the commands in the files under `references/`.
+
 Update the owner's site to the latest Anglesite template and dependencies. This is the ongoing maintenance command — safe, incremental, and explained in plain English.
 
 Read `EXPLAIN_STEPS` from `.site-config`. If `true` or not set, explain before every tool call that will trigger a permission prompt — tell the owner what you're about to do and why. If `false`, proceed without pre-announcing tool calls.
@@ -92,7 +96,7 @@ To undo a single changed file instead, run `git restore --source=HEAD --staged -
 Run the update comparison script to see what's changed between the site and the latest template:
 
 ```sh
-bash "references/scripts/update.sh" .
+bash "SKILL_DIR/references/scripts/update.sh" .
 ```
 
 The script outputs a categorized file list:

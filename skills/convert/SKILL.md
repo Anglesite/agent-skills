@@ -11,6 +11,10 @@ metadata:
   invocation: "user-facing"
 ---
 
+> **Paths in this skill.** Run every command from the site's folder. In commands, replace `SKILL_DIR`
+> with the absolute path of the folder that holds this `SKILL.md`. Paths that start with `references/`
+> are in that same folder. This also applies to the commands in the files under `references/`.
+
 Convert an existing static site generator project in the current directory to
 Anglesite (Astro + Keystatic CMS). Reads content from Hugo, Jekyll, Next.js,
 Gatsby, Nuxt, Docusaurus, VuePress, MkDocs, Eleventy, or Hexo projects.
@@ -106,7 +110,7 @@ Store the detected platform as PLATFORM.
 ### 0c — Scaffold Anglesite
 
 ```sh
-bash "references/scripts/scaffold.sh" --yes .
+bash "SKILL_DIR/references/scripts/scaffold.sh" --yes .
 ```
 
 Ask the essentials (normally gathered by `/anglesite:start`):

@@ -7,7 +7,7 @@ on macOS (no install, real-browser fingerprint) with Playwright as the
 cross-platform fallback. Run:
 
 ```sh
-node references/scripts/design-import/canva-safari.mjs --check
+node "SKILL_DIR/references/scripts/design-import/canva-safari.mjs" --check
 ```
 
 Branch on the exit code:

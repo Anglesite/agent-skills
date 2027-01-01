@@ -131,7 +131,7 @@ If PLATFORM is `wix` or `squarespace`, resolve which backend renders pages
 for extraction. Run:
 
 ```sh
-node references/scripts/import/browser/safari-driver.mjs --check
+node "SKILL_DIR/references/scripts/import/browser/safari-driver.mjs" --check
 ```
 
 Branch on the exit code:
@@ -159,8 +159,8 @@ JSON endpoints, and WebFetch; design tokens are skipped).
 Both backends share one invocation contract — the same flags and the same
 `tokens`/`content` JSON. Substitute the driver path for the resolved backend:
 
-- safari: `node references/scripts/import/browser/safari-driver.mjs "URL…" [flags]` (batch all URLs in ONE invocation; NDJSON out, one line per URL; a line with `"error"` falls back per-page like a Playwright timeout)
-- playwright: `node references/scripts/import/wix/wix-playwright.mjs "URL" [flags]` (one URL per invocation)
+- safari: `node "SKILL_DIR/references/scripts/import/browser/safari-driver.mjs" "URL…" [flags]` (batch all URLs in ONE invocation; NDJSON out, one line per URL; a line with `"error"` falls back per-page like a Playwright timeout)
+- playwright: `node "SKILL_DIR/references/scripts/import/wix/wix-playwright.mjs" "URL" [flags]` (one URL per invocation)
 
 Both drivers also accept `--fullPage`, reserved for a future full-page
 (header + footer image) extraction pass — no step in this skill passes it

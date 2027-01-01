@@ -11,6 +11,10 @@ metadata:
   invocation: "user-facing"
 ---
 
+> **Paths in this skill.** Run every command from the site's folder. In commands, replace `SKILL_DIR`
+> with the absolute path of the folder that holds this `SKILL.md`. Paths that start with `references/`
+> are in that same folder. This also applies to the commands in the files under `references/`.
+
 Welcome a new site owner. This is the first command they'll run — it combines discovery, project scaffolding, design, and tool installation into one guided session.
 
 ## Architecture decisions
@@ -163,7 +167,7 @@ Tell the owner: "Great — I know enough to get started! Now I'll set up the pro
 Then run:
 
 ```sh
-bash "references/scripts/scaffold.sh" --yes .
+bash "SKILL_DIR/references/scripts/scaffold.sh" --yes .
 ```
 
 This copies the website template (source code, docs, scripts, configuration) into the current directory. All subsequent steps work with these scaffolded files.

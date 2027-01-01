@@ -46,7 +46,7 @@ extracted from the homepage in Step 2a, so skip redundant style extraction:
   `--content-only`:
 
   ```sh
-  node references/scripts/import/browser/safari-driver.mjs "PAGE_URL_1" "PAGE_URL_2" … --content-only
+  node "SKILL_DIR/references/scripts/import/browser/safari-driver.mjs" "PAGE_URL_1" "PAGE_URL_2" … --content-only
   ```
 
   Read back the NDJSON lines, one per page.
@@ -54,7 +54,7 @@ extracted from the homepage in Step 2a, so skip redundant style extraction:
 - **playwright** — one invocation per page:
 
   ```sh
-  node references/scripts/import/wix/wix-playwright.mjs "PAGE_URL" --content-only
+  node "SKILL_DIR/references/scripts/import/wix/wix-playwright.mjs" "PAGE_URL" --content-only
   ```
 
 If the rendered backend fails on a specific page (Playwright timeout/crash, or
@@ -62,7 +62,7 @@ a Safari NDJSON line with `"error"`), fall back to curl + regex for that page:
 
 ```sh
 curl -sL --create-dirs -o .anglesite/tmp/wix-page.html "PAGE_URL"
-node references/scripts/import/wix/wix-extract.mjs page .anglesite/tmp/wix-page.html
+node "SKILL_DIR/references/scripts/import/wix/wix-extract.mjs" page .anglesite/tmp/wix-page.html
 ```
 
 Both methods strip navigation and footer boilerplate automatically.
@@ -97,7 +97,7 @@ Use the `resolvePageSlug` utility from `wix-extract.mjs`:
 
 ```sh
 node -e "
-  import { resolvePageSlug } from 'references/scripts/import/wix/wix-extract.mjs';
+  import { resolvePageSlug } from 'SKILL_DIR/references/scripts/import/wix/wix-extract.mjs';
   console.log(JSON.stringify(resolvePageSlug('WIX_SLUG', 'PAGE_TITLE')));
 "
 ```

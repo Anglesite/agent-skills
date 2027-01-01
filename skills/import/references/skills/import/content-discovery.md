@@ -201,7 +201,7 @@ script to get structured metadata (JSON-LD and OG tags):
 
 ```sh
 curl -sL --create-dirs -o .anglesite/tmp/wix-post.html "POST_URL"
-node references/scripts/import/wix/wix-extract.mjs meta .anglesite/tmp/wix-post.html
+node "SKILL_DIR/references/scripts/import/wix/wix-extract.mjs" meta .anglesite/tmp/wix-post.html
 ```
 
 This returns `{title, date, description, author, image}` — more accurate than

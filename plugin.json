@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "anglesite",
+  "version": "1.22.0",
+  "description": "AI webmaster that scaffolds, designs, and deploys Astro + Keystatic sites on Cloudflare Workers.",
+  "author": {
+    "name": "David W. Keith"
+  },
+  "homepage": "https://anglesite.dwk.io",
+  "repository": "https://github.com/Anglesite/anglesite-skills",
+  "license": "ISC",
+  "keywords": [
+    "website",
+    "small-business",
+    "astro",
+    "cloudflare",
+    "webmaster",
+    "ai",
+    "agents"
+  ]
+}

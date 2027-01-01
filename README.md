@@ -25,6 +25,11 @@ npx skills add Anglesite/agent-skills --skill start   # one skill
 
 Start with `start` in an empty folder: it scaffolds the site the other skills work on.
 
+This repository is also one [Agent Plugin](https://agent-plugins.org), with all the skills in it, for
+agents that [support the standard](https://agent-plugins.org/compatible-clients).
+
+In Codex, `$deploy` and `$domain` run only when you name them, because they publish the site or change its DNS.
+
 ## Skills
 
 | Skill | Description |

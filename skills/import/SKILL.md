@@ -12,6 +12,10 @@ metadata:
   argument-hint: "[website URL]"
 ---
 
+> **Paths in this skill.** Run every command from the site's folder. In commands, replace `SKILL_DIR`
+> with the absolute path of the folder that holds this `SKILL.md`. Paths that start with `references/`
+> are in that same folder. This also applies to the commands in the files under `references/`.
+
 Import blog posts, pages, and images from a live website URL. Supports
 WordPress, Squarespace, Wix, Webflow, GoDaddy, Ghost, Medium, Substack,
 Blogger, Shopify, Weebly, Tumblr, Micro.blog, WriteFreely, and Carrd. Detects
@@ -96,7 +100,7 @@ Stop.
 **If the directory is essentially empty** (only dotfiles like `.git`), scaffold:
 
 ```sh
-bash "references/scripts/scaffold.sh" --yes .
+bash "SKILL_DIR/references/scripts/scaffold.sh" --yes .
 ```
 
 No questions yet — the site name will be detected from the homepage in Step 3a, and the owner's name is collected later only if a downstream output needs it (see "On-demand owner name" in the `start` skill).
