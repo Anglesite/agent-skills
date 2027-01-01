@@ -6,98 +6,98 @@
       "title": "Get started & run the site",
       "description": "Create a site, keep it healthy and backed up, publish it, and set up its domain and email.",
       "skills": [
-        "start",
-        "check",
-        "update",
-        "backup",
-        "deploy",
-        "domain",
-        "email",
-        "export"
+        "anglesite-create-website",
+        "anglesite-check-website",
+        "anglesite-update-website",
+        "anglesite-backup",
+        "anglesite-deploy",
+        "anglesite-domain-dns",
+        "anglesite-business-email",
+        "anglesite-export-website"
       ]
     },
     {
       "title": "Move an existing site",
       "description": "Bring content and design over from another platform, project, or design tool.",
       "skills": [
-        "import",
-        "convert",
-        "design-import",
-        "redirects"
+        "anglesite-import-website",
+        "anglesite-convert-project",
+        "anglesite-design-import",
+        "anglesite-redirects"
       ]
     },
     {
       "title": "Design & brand",
       "description": "Visual identity, themes, motion, images, and printed materials.",
       "skills": [
-        "design-interview",
-        "themes",
-        "freedesignmd",
-        "animate",
-        "creative-canvas",
-        "og-images",
-        "optimize-images",
-        "photography",
-        "print",
-        "qr"
+        "anglesite-design-interview",
+        "anglesite-themes",
+        "anglesite-freedesignmd",
+        "anglesite-animate",
+        "anglesite-creative-canvas",
+        "anglesite-og-images",
+        "anglesite-optimize-images",
+        "anglesite-photo-shot-list",
+        "anglesite-print-materials",
+        "anglesite-qr-codes"
       ]
     },
     {
       "title": "Pages & content",
       "description": "Add pages and the content a small business needs, in one language or many.",
       "skills": [
-        "new-page",
-        "business-info",
-        "menu",
-        "podcast",
-        "copy-edit",
-        "i18n",
-        "search",
-        "seasonal",
-        "pwa"
+        "anglesite-new-page",
+        "anglesite-business-info",
+        "anglesite-restaurant-menu",
+        "anglesite-podcast",
+        "anglesite-copy-edit",
+        "anglesite-i18n",
+        "anglesite-site-search",
+        "anglesite-seasonal-content",
+        "anglesite-pwa"
       ]
     },
     {
       "title": "Sell & take payments",
       "description": "Stores, buy buttons, donations, memberships, and bookings.",
       "skills": [
-        "add-store",
-        "buy-button",
-        "shopify-buy-button",
-        "snipcart",
-        "lemon-squeezy",
-        "paddle",
-        "donations",
-        "membership",
-        "booking"
+        "anglesite-add-store",
+        "anglesite-buy-button",
+        "anglesite-shopify-buy-button",
+        "anglesite-snipcart",
+        "anglesite-lemon-squeezy",
+        "anglesite-paddle",
+        "anglesite-donations",
+        "anglesite-membership",
+        "anglesite-booking"
       ]
     },
     {
       "title": "Reach & engage visitors",
       "description": "Forms, newsletters, comments, sharing, reviews, and the open social web.",
       "skills": [
-        "contact",
-        "forms",
-        "inbox",
-        "newsletter",
-        "giscus",
-        "share",
-        "social-media",
-        "repurpose",
-        "reputation",
-        "testimonials",
-        "indieweb"
+        "anglesite-contact-form",
+        "anglesite-forms",
+        "anglesite-form-inbox",
+        "anglesite-newsletter",
+        "anglesite-giscus-comments",
+        "anglesite-share-button",
+        "anglesite-social-media",
+        "anglesite-repurpose-post",
+        "anglesite-review-replies",
+        "anglesite-testimonials",
+        "anglesite-indieweb"
       ]
     },
     {
       "title": "Measure & optimize",
       "description": "Search visibility, analytics, experiments, ad pixels, and consent.",
       "skills": [
-        "seo",
-        "stats",
-        "experiment",
-        "tracking",
-        "consent"
+        "anglesite-seo",
+        "anglesite-traffic-stats",
+        "anglesite-ab-test",
+        "anglesite-ad-tracking",
+        "anglesite-cookie-consent"
       ]
     }
   ]
